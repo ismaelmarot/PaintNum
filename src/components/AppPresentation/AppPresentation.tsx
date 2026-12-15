@@ -1,4 +1,5 @@
 import type { MouseEventHandler } from 'react'
+import type { AppPresentationProps } from '@/interfaces/appPresentatio'
 import {
   PresentationContainer,
   PresentationContentStyled,
@@ -10,10 +11,6 @@ import {
   PresentationVersion,
   PresentationDeveloper,
 } from '@/components/AppPresentation/AppPresentation.styles'
-
-interface AppPresentationProps {
-  onDismiss?: () => void
-}
 
 const AppPresentation = ({ onDismiss }: AppPresentationProps) => {
   const handleDismiss: MouseEventHandler<HTMLButtonElement> = () => {
