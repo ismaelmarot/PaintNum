@@ -1,13 +1,6 @@
-import type { MouseEventHandler } from 'react'
 import { Bar, Brand, BrandHint, GhostButton, BarActions } from '@/components/TopBar/TopBar.styles'
+import type { TopBarProps } from '@/interfaces/topBar'
 
-export interface TopBarProps {
-  hasImage: boolean
-  replaceButtonProps?: {
-    label: string
-    onClick: MouseEventHandler<HTMLButtonElement>
-  }
-}
 
 /** Barra superior con la identidad de la app y acciones globales. */
 export function TopBar({ hasImage, replaceButtonProps }: TopBarProps) {
